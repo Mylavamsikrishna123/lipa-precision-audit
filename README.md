@@ -2,6 +2,8 @@
 
 Code, configuration and results for the manuscript *Limits of Label-Free Precision Monitoring under Distribution Shift: How Few Labels Does a Per-Group Audit Need?* (M. Vamsi Krishna and S. Sri Harsha, Koneru Lakshmaiah Education Foundation).
 
+Archived version 1.0.0: https://doi.org/10.5281/zenodo.25832499
+
 ## Contents
 
 | Path | What it is |
