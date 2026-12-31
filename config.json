@@ -4,7 +4,8 @@
     "revision": [
       20261231,
       20261232,
-      20261233
+      20261233,
+      20261234
     ]
   },
   "classifiers": [
@@ -101,5 +102,34 @@
       "p_star": 0.01,
       "target_value": 0
     }
+  },
+  "confirmatory_study": {
+    "states": 24,
+    "pairs": 12,
+    "pairing_seed": 20261234,
+    "tasks": [
+      "ACS income",
+      "ACS public coverage"
+    ],
+    "groups": "sex",
+    "check_sizes": [
+      50,
+      100,
+      160
+    ]
+  },
+  "joint_shift": {
+    "simulation_runs": 200,
+    "budget": 1.5,
+    "covariate_beta": [
+      0,
+      0.5,
+      1.0
+    ],
+    "outcome_model": "logistic stack of logistic regression, gradient boosting, random forest (300 trees, min leaf 10)",
+    "shares": [
+      0.25,
+      0.5
+    ]
   }
 }

@@ -25,3 +25,6 @@ Proposition 3 defines the budget on the odds given all features, after condition
 ## N. Audit code of the original authors (R1.9). Exploratory
 - Betting audit: wealth paths of our code against `methods.py` of github.com/bchugg/auditing-fairness on 200 random sequences.
 - Bootstrap audit: package `fairaudit` 0.0.1 (confidence intervals, `prob_bound` rescaling, w_0 = infinity, 500 bootstrap samples) on the 36 pairs and the 14 race x sex sets at 50 and 200 labels per group, 100 repetitions, on the same draws as LiPA: joint coverage and mean width.
+
+## Note added after the study
+Parts L and M were run as planned. Part N (comparison with the audit code of the original authors) was not run: executing third-party code was not permitted in the working environment. The paper states that both fairness audits are re-implementations.

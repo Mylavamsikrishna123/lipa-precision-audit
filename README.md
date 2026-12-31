@@ -6,10 +6,10 @@ Code, configuration and results for the manuscript *Limits of Label-Free Precisi
 
 | Path | What it is |
 |---|---|
-| `LiPA_full_run.ipynb` | The complete code in one notebook, with checkpoints. Sections 1–6 follow the study plan; sections 7–12 are exploratory; section 12 holds the analyses added for the journal revision. |
+| `LiPA_full_run.ipynb` | The complete code in one notebook, with checkpoints. Sections 1–6 follow the study plan; sections 7–12 are exploratory; section 12 holds the analyses added for the journal revision; section 13 holds the second confirmatory study and the joint-shift analysis (steps 39 and 40). |
 | `config.json` | Experimental configuration and random seeds. The notebook sets the same values in its cells; this file documents them. |
 | `requirements.txt` | Package versions used (Python 3.13). |
-| `plans/` | The study plan with hypotheses H1–H4, and the plan of the revision analyses, each written before the analyses were run. Neither was registered publicly. |
+| `plans/` | The study plan with hypotheses H1–H4, and the plan of the revision analyses, each written before the analyses were run. Neither was registered publicly. `confirmatory_plan.md` is the plan of the second study; it was pushed to this repository (commit e93d418) before the study's data were analysed. |
 | `results/` | Every result table. |
 | `figures/` | The figures of the paper. |
 
@@ -21,11 +21,11 @@ The notebook runs on Kaggle, Google Colab or a local computer. A CPU is enough; 
 - **Colab:** open the notebook, allow Drive access in Step 1, then run all cells.
 - **Local:** `pip install -r requirements.txt jupyterlab`, open the notebook and run all cells.
 
-It downloads about 600 MB of public data on the first run. Expect about 30 minutes. If the session stops, run Steps 0 and 1 again and then all cells; finished steps are skipped. For an exact match with the reported numbers use the pinned versions (`PIN = True` in Step 0). Other versions change individual figures slightly.
+It downloads about 1.2 GB of public data on the first run. Expect about 40 minutes. If the session stops, run Steps 0 and 1 again and then all cells; finished steps are skipped. For an exact match with the reported numbers use the pinned versions (`PIN = True` in Step 0). Other versions change individual figures slightly.
 
 ## Reproducibility check
 
-On 2026-12-31 the complete notebook, including steps 37 and 38, was run from start to finish in an empty folder on a second computer (Linux, same package versions). The tables agreed with those in `results/`: all differences were below 0.0004, apart from the timing table. `v5_label_lower_bound.csv` was corrected in this version (the least number of labels for a claimed precision of 0.15 or 0.85 and an error of 0.15 is 35, not 34).
+On 2026-12-31 the complete notebook, including steps 37 to 40, was run from start to finish in an empty folder on a second computer (Linux, same package versions). The tables agreed with those in `results/`: all differences were below 0.0004, apart from the timing table. `v5_label_lower_bound.csv` was corrected in this version (the least number of labels for a claimed precision of 0.15 or 0.85 and an error of 0.15 is 35, not 34).
 
 ## Data (not redistributed here)
 
@@ -33,7 +33,7 @@ On 2026-12-31 the complete notebook, including steps 37 and 38, was run from sta
 |---|---|
 | Diabetes 130-US Hospitals 1999–2008 | UCI Machine Learning Repository, https://doi.org/10.24432/C5230J (CC BY 4.0) |
 | Bank Marketing | UCI Machine Learning Repository, dataset 222 (CC BY 4.0) |
-| ACS 2018 1-year person files: CA, TX, NY, FL, IL, PA, GA, WA | U.S. Census Bureau, `www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/` |
+| ACS 2018 1-year person files: CA, TX, NY, FL, IL, PA, GA, WA; second study: AL, AZ, CO, CT, IA, IN, KY, LA, MA, MD, MI, MN, MO, NC, NJ, NV, OH, OK, OR, SC, TN, UT, VA, WI | U.S. Census Bureau, `www2.census.gov/programs-surveys/acs/data/pums/2018/1-Year/` |
 
 SHA-256 of the files used:
 
@@ -62,6 +62,8 @@ e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4  bank.zip
 | Warning check (Section 4.4, Figure 4) | `v3_sim_warning_cp.csv`, `v3_warning_planning.csv`, `real_warning_check.csv` |
 | Label-efficient alternatives (Table 5) | `r1_baselines.csv`, `table_ppi_ratio.csv`; fairness audits: `r2_betting_audit.csv`, `r2_bootstrap_audit.csv` |
 | Limits (Section 4.6, Table 6, Figures 5 and 6) | `v5_labelfree_limits.csv`, `v5_label_lower_bound.csv`, `v5_loo_budget.csv`, `r1_gamma_misspecified.csv`, `r1_gamma_from_audit.csv`, `r1_calibration_uncertainty.csv`, `r2_budget_after_reweighting.csv`, `r1_shift_grid.csv` |
+| Second confirmatory study (Sections 3.6, 4.1, 4.4, 4.6, Table 2) | `r3_confirmatory_cells.csv`, `r3_confirmatory_tests.csv`, `r3_confirmatory_blocks.csv`, `r3_width_budget_all_precisions.csv` |
+| Joint covariate and concept shift (Sections 3.5, 4.6) | `r3_joint_shift_cells.csv`, `r3_joint_shift_simulation.csv` |
 | Small pools and many groups (Section 4.7, Table 7) | `r1_finite_pool.csv`, `r1_finite_pool_need.csv`, `r1_many_groups.csv` |
 | Computing time (Section 4.8) | `v4_compute_cost.csv` (varies by machine) |
 
