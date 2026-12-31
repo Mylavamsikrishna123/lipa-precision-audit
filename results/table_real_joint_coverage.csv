@@ -1,0 +1,21 @@
+dataset,clf,m,joint
+"ACS Income (CA to TX, 2018)",hgb,25.0,1.0
+"ACS Income (CA to TX, 2018)",hgb,50.0,1.0
+"ACS Income (CA to TX, 2018)",hgb,100.0,0.9966666666666667
+"ACS Income (CA to TX, 2018)",hgb,200.0,1.0
+"ACS Income (CA to TX, 2018)",hgb,400.0,1.0
+"ACS Income (CA to TX, 2018)",logreg,25.0,0.9966666666666667
+"ACS Income (CA to TX, 2018)",logreg,50.0,0.9933333333333333
+"ACS Income (CA to TX, 2018)",logreg,100.0,0.9966666666666667
+"ACS Income (CA to TX, 2018)",logreg,200.0,0.9966666666666667
+"ACS Income (CA to TX, 2018)",logreg,400.0,0.9933333333333333
+Diabetes-130 (emergency to other admissions),hgb,25.0,0.9933333333333333
+Diabetes-130 (emergency to other admissions),hgb,50.0,1.0
+Diabetes-130 (emergency to other admissions),hgb,100.0,0.9966666666666667
+Diabetes-130 (emergency to other admissions),hgb,200.0,0.99
+Diabetes-130 (emergency to other admissions),hgb,400.0,0.9933333333333333
+Diabetes-130 (emergency to other admissions),logreg,25.0,1.0
+Diabetes-130 (emergency to other admissions),logreg,50.0,1.0
+Diabetes-130 (emergency to other admissions),logreg,100.0,0.9966666666666667
+Diabetes-130 (emergency to other admissions),logreg,200.0,0.9966666666666667
+Diabetes-130 (emergency to other admissions),logreg,400.0,0.9933333333333333

@@ -1,0 +1,4 @@
+dataset,source_n,source_prev,target_n,target_prev,train_n,val_n
+Diabetes-130,36488,0.0894,35027,0.0865,24446,12042
+"Diabetes-130, excluding deceased/hospice (sensitivity)",35478,0.0918,34509,0.0877,23770,11708
+ACS Income CA to TX 2018,195665,0.4106,135924,0.3648,131095,64570

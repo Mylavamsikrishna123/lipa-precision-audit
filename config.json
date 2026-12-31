@@ -1,0 +1,11 @@
+{
+  "seeds": {"paper": 20261211, "revision": [20261231, 20261232]},
+  "classifiers": ["logistic regression (max_iter 3000, standardised)", "HistGradientBoostingClassifier (defaults)"],
+  "thresholds": {"ACS tasks": 0.5, "Diabetes-130 and Bank Marketing": "top 20% of source validation scores", "sensitivity": [0.3, 0.7, "common top 20%"]},
+  "source_split": {"train": 0.67, "validation": 0.33, "stratified": true},
+  "simulation": {"features": 8, "groups": 2, "class_shift_sd": 0.55, "source_prevalence": 0.30, "train": 20000, "validation": 10000, "target": 30000, "target_pools": 3, "audits_per_cell": 300},
+  "audit_sizes": [25, 50, 100, 200, 400],
+  "levels": {"report": 0.05, "warning_check": 0.10, "several_groups": "alpha / G"},
+  "em": {"iterations": 300, "diagnostic_tolerance": 1e-8, "start_values": [0.01, 0.1, "source prevalence", 0.5, 0.9]},
+  "revision": {"baseline_repetitions": 1000, "baseline_audit_sizes": [50, 100, 200, 400], "calibration_bootstraps": 200, "shift_budgets": [1.1, 1.25, 1.5, 1.75, 2, 2.5, 3], "pool_sizes": [30, 50, 100, 200, 500, 1000, 2000, 5000]}
+}

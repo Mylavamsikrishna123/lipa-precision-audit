@@ -1,0 +1,5 @@
+method,max_err_own_assumption,max_err_violating,own_ok,fails_outside
+source PPV,0.0068,0.2182,True,True
+importance-weighted,0.0146,0.2086,True,True
+confidence-based,0.0104,0.1856,True,True
+label-shift EM,0.0138,0.1906,True,True

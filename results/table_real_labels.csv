@@ -1,0 +1,9 @@
+dataset,clf,group,labels_for_width_0.15
+"ACS Income (CA to TX, 2018)",hgb,0,400.0
+"ACS Income (CA to TX, 2018)",hgb,1,400.0
+"ACS Income (CA to TX, 2018)",logreg,0,400.0
+"ACS Income (CA to TX, 2018)",logreg,1,400.0
+Diabetes-130 (emergency to other admissions),hgb,0,200.0
+Diabetes-130 (emergency to other admissions),hgb,1,200.0
+Diabetes-130 (emergency to other admissions),logreg,0,200.0
+Diabetes-130 (emergency to other admissions),logreg,1,200.0

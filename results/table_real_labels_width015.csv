@@ -1,0 +1,9 @@
+dataset,clf,group,truth,cp_labels_w015,bet_labels_w015_interp
+"ACS Income (CA to TX, 2018)",hgb,0,0.7073776059355243,155,261
+"ACS Income (CA to TX, 2018)",hgb,1,0.626086578581363,170,294
+"ACS Income (CA to TX, 2018)",logreg,0,0.7073471331335257,155,261
+"ACS Income (CA to TX, 2018)",logreg,1,0.5994780545670225,175,300
+Diabetes-130 (emergency to other admissions),hgb,0,0.1603480422622747,105,175
+Diabetes-130 (emergency to other admissions),hgb,1,0.1480487804878048,100,163
+Diabetes-130 (emergency to other admissions),logreg,0,0.1561032863849765,100,169
+Diabetes-130 (emergency to other admissions),logreg,1,0.1472045293701344,100,162

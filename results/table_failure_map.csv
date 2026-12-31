@@ -1,0 +1,5 @@
+method,none,covariate-low,covariate-high,label-low,label-high,concept-low,concept-high,joint
+confidence-based,0.0055,0.009,0.0104,0.1821,0.3416,0.0454,0.1604,0.1856
+importance-weighted,0.0075,0.0106,0.0146,0.1996,0.3834,0.0694,0.2086,0.1863
+label-shift EM,0.0101,0.0929,0.149,0.0128,0.0138,0.0814,0.1906,0.1526
+source PPV,0.0068,0.0178,0.0231,0.2004,0.3797,0.0751,0.2182,0.1884

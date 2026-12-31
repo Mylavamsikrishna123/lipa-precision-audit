@@ -1,0 +1,33 @@
+dataset,clf,group,method,abs_error,alarm_rate
+Diabetes-130 (emergency to other admissions),logreg,0,source PPV,0.0011106439632821707,0.0033333333333333335
+Diabetes-130 (emergency to other admissions),logreg,0,importance-weighted,0.03972232843127804,0.03
+Diabetes-130 (emergency to other admissions),logreg,0,confidence-based,0.017677554287993974,0.006666666666666667
+Diabetes-130 (emergency to other admissions),logreg,0,label-shift EM,0.29605683044195386,0.9933333333333333
+Diabetes-130 (emergency to other admissions),logreg,1,source PPV,0.013764131598526491,0.023333333333333334
+Diabetes-130 (emergency to other admissions),logreg,1,importance-weighted,0.022286421953416707,0.023333333333333334
+Diabetes-130 (emergency to other admissions),logreg,1,confidence-based,0.03202482504435497,0.023333333333333334
+Diabetes-130 (emergency to other admissions),logreg,1,label-shift EM,0.2369630048180835,0.91
+Diabetes-130 (emergency to other admissions),hgb,0,source PPV,0.006109022854715956,0.02
+Diabetes-130 (emergency to other admissions),hgb,0,importance-weighted,0.012391524828669731,0.006666666666666667
+Diabetes-130 (emergency to other admissions),hgb,0,confidence-based,0.0013371961951905986,0.006666666666666667
+Diabetes-130 (emergency to other admissions),hgb,0,label-shift EM,0.07147134508004296,0.07666666666666666
+Diabetes-130 (emergency to other admissions),hgb,1,source PPV,0.006496674057649671,0.0033333333333333335
+Diabetes-130 (emergency to other admissions),hgb,1,importance-weighted,0.0008593481331347075,0.0033333333333333335
+Diabetes-130 (emergency to other admissions),hgb,1,confidence-based,0.021874629010776525,0.02
+Diabetes-130 (emergency to other admissions),hgb,1,label-shift EM,0.0771932436021644,0.13
+"ACS Income (CA to TX, 2018)",logreg,0,source PPV,0.0570167305738829,0.06666666666666667
+"ACS Income (CA to TX, 2018)",logreg,0,importance-weighted,0.06260296891564798,0.06666666666666667
+"ACS Income (CA to TX, 2018)",logreg,0,confidence-based,0.06059856711215228,0.06666666666666667
+"ACS Income (CA to TX, 2018)",logreg,0,label-shift EM,0.09224513887087749,0.17666666666666667
+"ACS Income (CA to TX, 2018)",logreg,1,source PPV,0.1217851033277143,0.23666666666666666
+"ACS Income (CA to TX, 2018)",logreg,1,importance-weighted,0.11663265840768444,0.23
+"ACS Income (CA to TX, 2018)",logreg,1,confidence-based,0.12166313203452339,0.23666666666666666
+"ACS Income (CA to TX, 2018)",logreg,1,label-shift EM,0.16376298272361756,0.5566666666666666
+"ACS Income (CA to TX, 2018)",hgb,0,source PPV,0.09054022265715089,0.16666666666666666
+"ACS Income (CA to TX, 2018)",hgb,0,importance-weighted,0.09118774396617824,0.16666666666666666
+"ACS Income (CA to TX, 2018)",hgb,0,confidence-based,0.08529930932167662,0.14
+"ACS Income (CA to TX, 2018)",hgb,0,label-shift EM,0.1291577070678428,0.38
+"ACS Income (CA to TX, 2018)",hgb,1,source PPV,0.13649022633415164,0.36666666666666664
+"ACS Income (CA to TX, 2018)",hgb,1,importance-weighted,0.13547477041853506,0.35333333333333333
+"ACS Income (CA to TX, 2018)",hgb,1,confidence-based,0.130131324187433,0.3
+"ACS Income (CA to TX, 2018)",hgb,1,label-shift EM,0.16205220656572605,0.5033333333333333

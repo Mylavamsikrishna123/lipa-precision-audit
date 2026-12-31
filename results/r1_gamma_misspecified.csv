@@ -1,0 +1,71 @@
+Gamma,dataset,attr,n,inside
+1.1,ACS income,age,28,1
+1.1,ACS income,race,56,2
+1.1,ACS income,race x sex,112,7
+1.1,ACS income,sex,28,1
+1.1,ACS public coverage,sex,28,7
+1.1,Bank marketing,age,4,0
+1.1,Bank marketing,marital,4,0
+1.1,Diabetes-130,age,4,1
+1.1,Diabetes-130,race,6,1
+1.1,Diabetes-130,sex,4,1
+1.25,ACS income,age,28,6
+1.25,ACS income,race,56,14
+1.25,ACS income,race x sex,112,23
+1.25,ACS income,sex,28,5
+1.25,ACS public coverage,sex,28,12
+1.25,Bank marketing,age,4,0
+1.25,Bank marketing,marital,4,0
+1.25,Diabetes-130,age,4,3
+1.25,Diabetes-130,race,6,5
+1.25,Diabetes-130,sex,4,3
+1.5,ACS income,age,28,10
+1.5,ACS income,race,56,29
+1.5,ACS income,race x sex,112,58
+1.5,ACS income,sex,28,12
+1.5,ACS public coverage,sex,28,16
+1.5,Bank marketing,age,4,0
+1.5,Bank marketing,marital,4,0
+1.5,Diabetes-130,age,4,3
+1.5,Diabetes-130,race,6,6
+1.5,Diabetes-130,sex,4,4
+1.75,ACS income,age,28,18
+1.75,ACS income,race,56,39
+1.75,ACS income,race x sex,112,76
+1.75,ACS income,sex,28,15
+1.75,ACS public coverage,sex,28,17
+1.75,Bank marketing,age,4,0
+1.75,Bank marketing,marital,4,0
+1.75,Diabetes-130,age,4,4
+1.75,Diabetes-130,race,6,6
+1.75,Diabetes-130,sex,4,4
+2.0,ACS income,age,28,23
+2.0,ACS income,race,56,47
+2.0,ACS income,race x sex,112,93
+2.0,ACS income,sex,28,22
+2.0,ACS public coverage,sex,28,18
+2.0,Bank marketing,age,4,0
+2.0,Bank marketing,marital,4,0
+2.0,Diabetes-130,age,4,4
+2.0,Diabetes-130,race,6,6
+2.0,Diabetes-130,sex,4,4
+2.5,ACS income,age,28,27
+2.5,ACS income,race,56,55
+2.5,ACS income,race x sex,112,108
+2.5,ACS income,sex,28,27
+2.5,ACS public coverage,sex,28,21
+2.5,Bank marketing,age,4,0
+2.5,Bank marketing,marital,4,0
+2.5,Diabetes-130,age,4,4
+2.5,Diabetes-130,race,6,6
+2.5,Diabetes-130,sex,4,4
+3.0,ACS income,age,28,28
+3.0,ACS income,race,56,56
+3.0,ACS income,race x sex,112,111
+3.0,ACS income,sex,28,28
+3.0,ACS public coverage,sex,28,24
+3.0,Bank marketing,age,4,0
+3.0,Bank marketing,marital,4,0
+3.0,Diabetes-130,age,4,4
+3.0,Diabetes-130,race,6,6
+3.0,Diabetes-130,sex,4,4

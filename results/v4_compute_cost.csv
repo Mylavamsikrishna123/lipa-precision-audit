@@ -1,0 +1,8 @@
+step,kind,seconds,n_target,n_flagged_group
+Source PPV,label-free,2.1009000022331747e-05,135924,21075
+Importance-weighted (incl. domain classifier fit),label-free,0.26250289800003657,135924,21075
+Confidence-based (incl. isotonic fit),label-free,0.007995311000001948,135924,21075
+"Label-shift EM (incl. isotonic fit, 300 iterations)",label-free,0.11041309899997032,135924,21075
+ATC on flagged cases,label-free,0.00041889300001685115,135924,21075
+"Clopper–Pearson interval, m = 200",audit,8.733099997471072e-05,135924,21075
+"Betting interval (400-point grid), m = 200",audit,0.0031690284999967844,135924,21075
