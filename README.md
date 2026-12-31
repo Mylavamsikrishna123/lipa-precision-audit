@@ -60,7 +60,7 @@ e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4  bank.zip
 | Label budgets, gap interval (Section 4.2) | `table_exact_binomial.csv`, `table_labels_width015_by_cell.csv`, `table_real_labels_width015.csv`, `table_real_exact_cp.csv`, `table_bonferroni_budget.csv`, `table_gap_newcombe.csv` |
 | Wrong or missing labels, safeguards (Table 4) | `r1_audit_reliability.csv`, `v3_real_audit_robustness.csv`, `v3_sim_label_noise.csv` |
 | Warning check (Section 4.4, Figure 4) | `v3_sim_warning_cp.csv`, `v3_warning_planning.csv`, `real_warning_check.csv` |
-| Label-efficient alternatives (Table 5) | `r1_baselines.csv`, `table_ppi_ratio.csv`; fairness audits: `r2_betting_audit.csv`, `r2_bootstrap_audit.csv` |
+| Label-efficient alternatives (Table 5) | `r1_baselines.csv`, `table_ppi_ratio.csv`; fairness audits: `r2_betting_audit.csv`, `r2_bootstrap_audit.csv`; check against the code of their authors (`extra/check_author_code.py`): `r3_betting_code_check.csv`, `r3_bootstrap_code_check.csv` |
 | Limits (Section 4.6, Table 6, Figures 5 and 6) | `v5_labelfree_limits.csv`, `v5_label_lower_bound.csv`, `v5_loo_budget.csv`, `r1_gamma_misspecified.csv`, `r1_gamma_from_audit.csv`, `r1_calibration_uncertainty.csv`, `r2_budget_after_reweighting.csv`, `r1_shift_grid.csv` |
 | Second confirmatory study (Sections 3.6, 4.1, 4.4, 4.6, Table 2) | `r3_confirmatory_cells.csv`, `r3_confirmatory_tests.csv`, `r3_confirmatory_blocks.csv`, `r3_width_budget_all_precisions.csv` |
 | Joint covariate and concept shift (Sections 3.5, 4.6) | `r3_joint_shift_cells.csv`, `r3_joint_shift_simulation.csv` |
