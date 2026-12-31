@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite this archive."
+type: software
+title: 'LiPA: code and results for "Limits of Label-Free Precision Monitoring under Distribution Shift: How Few Labels Does a Per-Group Audit Need?"'
+authors:
+  - name: M. Vamsi Krishna
+    orcid: "https://orcid.org/0009-0001-8313-4762"
+  - name: S. Sri Harsha
+version: 1.0.0
+license: MIT
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25832499
+repository-code: "https://github.com/Mylavamsikrishna123/lipa-precision-audit"
