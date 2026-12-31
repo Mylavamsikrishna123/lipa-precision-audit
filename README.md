@@ -72,3 +72,7 @@ e0bf5f5de5b846e2f18e9d90606637267d46dfa260e0f17bb12e605db5efbeb4  bank.zip
 ## AI assistance
 
 The code, analyses, figures and drafts of the text were produced with Claude (Anthropic) under the authors' direction. The authors are responsible for the content.
+
+## Licence
+
+Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`.
