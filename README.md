@@ -75,4 +75,4 @@ The code, analyses, figures and drafts of the text were produced with Claude (An
 
 ## Licence
 
-Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE`.
+MIT License, see `LICENSE`. The public datasets that the notebook downloads keep their own terms.
