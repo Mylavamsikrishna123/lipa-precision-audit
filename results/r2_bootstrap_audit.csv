@@ -1,0 +1,201 @@
+setting,dataset,target,clf,thr,attr,groups,m,joint_lipa,width_lipa,joint_boot,width_boot
+pair,ACS income,TX,logreg,rule,sex,2,50,0.972,0.3066742626389114,0.95,0.2975360000000001
+pair,ACS income,TX,logreg,rule,sex,2,100,0.96,0.21726478143192418,0.944,0.2112996
+pair,ACS income,TX,logreg,rule,sex,2,200,0.968,0.15333335444858773,0.956,0.1497413
+pair,ACS income,TX,logreg,rule,sex,2,400,0.966,0.10795282289291037,0.958,0.10598075
+pair,ACS income,NY,logreg,rule,sex,2,50,0.96,0.2950929670074809,0.934,0.284794
+pair,ACS income,NY,logreg,rule,sex,2,100,0.954,0.20918868081262357,0.938,0.203218
+pair,ACS income,NY,logreg,rule,sex,2,200,0.958,0.1474124881123668,0.948,0.1438277
+pair,ACS income,NY,logreg,rule,sex,2,400,0.958,0.10346699347646252,0.952,0.10132862499999999
+pair,ACS income,FL,logreg,rule,sex,2,50,0.978,0.31662719788895866,0.962,0.30639679999999997
+pair,ACS income,FL,logreg,rule,sex,2,100,0.966,0.22429084180756514,0.942,0.217784
+pair,ACS income,FL,logreg,rule,sex,2,200,0.962,0.15824651259867523,0.942,0.15467630000000002
+pair,ACS income,FL,logreg,rule,sex,2,400,0.96,0.11143365896114237,0.95,0.10951765000000001
+pair,ACS income,IL,logreg,rule,sex,2,50,0.98,0.3022993374747474,0.962,0.2928712
+pair,ACS income,IL,logreg,rule,sex,2,100,0.972,0.21467935626237686,0.954,0.20849400000000004
+pair,ACS income,IL,logreg,rule,sex,2,200,0.966,0.1511752316792182,0.956,0.147472
+pair,ACS income,IL,logreg,rule,sex,2,400,0.94,0.1064058519584156,0.936,0.1046187
+pair,ACS income,PA,logreg,rule,sex,2,50,0.984,0.30897301655906384,0.95,0.29950160000000003
+pair,ACS income,PA,logreg,rule,sex,2,100,0.962,0.21949091594498726,0.946,0.21341879999999996
+pair,ACS income,PA,logreg,rule,sex,2,200,0.96,0.15446569336788638,0.946,0.1503761
+pair,ACS income,PA,logreg,rule,sex,2,400,0.96,0.10872730696673699,0.95,0.10675457499999999
+pair,ACS income,GA,logreg,rule,sex,2,50,0.972,0.3108853901593918,0.944,0.301864
+pair,ACS income,GA,logreg,rule,sex,2,100,0.976,0.22000208265570445,0.956,0.21365800000000001
+pair,ACS income,GA,logreg,rule,sex,2,200,0.95,0.1548594764747458,0.946,0.1512937
+pair,ACS income,GA,logreg,rule,sex,2,400,0.96,0.10910351072126359,0.946,0.10714005
+pair,ACS income,WA,logreg,rule,sex,2,50,0.968,0.29123153966866167,0.934,0.281098
+pair,ACS income,WA,logreg,rule,sex,2,100,0.962,0.20711162138211625,0.948,0.2014944
+pair,ACS income,WA,logreg,rule,sex,2,200,0.96,0.14565093669525805,0.928,0.14249040000000002
+pair,ACS income,WA,logreg,rule,sex,2,400,0.954,0.1026640770688015,0.948,0.1011664
+pair,ACS income,TX,hgb,rule,sex,2,50,0.964,0.3052805682963442,0.944,0.29563120000000004
+pair,ACS income,TX,hgb,rule,sex,2,100,0.974,0.21590617110679383,0.946,0.2099316
+pair,ACS income,TX,hgb,rule,sex,2,200,0.938,0.15213979120035045,0.926,0.14849959999999998
+pair,ACS income,TX,hgb,rule,sex,2,400,0.948,0.10726218266711562,0.944,0.10540385
+pair,ACS income,NY,hgb,rule,sex,2,50,0.964,0.2872505716904004,0.938,0.27763200000000005
+pair,ACS income,NY,hgb,rule,sex,2,100,0.964,0.20359668132392586,0.956,0.1969208
+pair,ACS income,NY,hgb,rule,sex,2,200,0.964,0.1431959160965066,0.948,0.1395039
+pair,ACS income,NY,hgb,rule,sex,2,400,0.964,0.10050035347987811,0.95,0.0983649
+pair,ACS income,FL,hgb,rule,sex,2,50,0.978,0.3148442556605617,0.946,0.3047152
+pair,ACS income,FL,hgb,rule,sex,2,100,0.954,0.22293949369166333,0.934,0.2162396
+pair,ACS income,FL,hgb,rule,sex,2,200,0.968,0.15721157275562408,0.958,0.1536398
+pair,ACS income,FL,hgb,rule,sex,2,400,0.956,0.11078993902409372,0.948,0.1087587
+pair,ACS income,IL,hgb,rule,sex,2,50,0.956,0.2973023099273183,0.932,0.287252
+pair,ACS income,IL,hgb,rule,sex,2,100,0.966,0.2112889458208437,0.95,0.2049388
+pair,ACS income,IL,hgb,rule,sex,2,200,0.956,0.1486658687896175,0.946,0.1454116
+pair,ACS income,IL,hgb,rule,sex,2,400,0.954,0.10471515042777456,0.956,0.10266292500000002
+pair,ACS income,PA,hgb,rule,sex,2,50,0.954,0.3079682873775701,0.94,0.29842719999999995
+pair,ACS income,PA,hgb,rule,sex,2,100,0.948,0.21805233211344166,0.928,0.21229040000000005
+pair,ACS income,PA,hgb,rule,sex,2,200,0.956,0.153732909922006,0.946,0.14991759999999998
+pair,ACS income,PA,hgb,rule,sex,2,400,0.952,0.10831017502426603,0.948,0.10624755000000001
+pair,ACS income,GA,hgb,rule,sex,2,50,0.958,0.30836807324975474,0.942,0.29917280000000007
+pair,ACS income,GA,hgb,rule,sex,2,100,0.958,0.21936184150865257,0.944,0.21360559999999998
+pair,ACS income,GA,hgb,rule,sex,2,200,0.954,0.15461035830951106,0.952,0.1511396
+pair,ACS income,GA,hgb,rule,sex,2,400,0.952,0.10895398185754919,0.94,0.1071086
+pair,ACS income,WA,hgb,rule,sex,2,50,0.978,0.28346368692443086,0.956,0.2732828
+pair,ACS income,WA,hgb,rule,sex,2,100,0.96,0.20083862194388807,0.952,0.19479600000000002
+pair,ACS income,WA,hgb,rule,sex,2,200,0.972,0.14169119777073688,0.956,0.13808779999999998
+pair,ACS income,WA,hgb,rule,sex,2,400,0.958,0.09947947895752705,0.964,0.09774195
+pair,ACS public coverage,TX,logreg,rule,sex,2,50,0.98,0.32271414645365326,0.952,0.31344479999999997
+pair,ACS public coverage,TX,logreg,rule,sex,2,100,0.974,0.22892805685230264,0.962,0.2226276
+pair,ACS public coverage,TX,logreg,rule,sex,2,200,0.96,0.1615328172489212,0.94,0.1576565
+pair,ACS public coverage,TX,logreg,rule,sex,2,400,0.974,0.11377975659726434,0.962,0.11194912500000001
+pair,ACS public coverage,NY,logreg,rule,sex,2,50,0.982,0.28668347397122795,0.96,0.2756296
+pair,ACS public coverage,NY,logreg,rule,sex,2,100,0.958,0.20241133221472812,0.938,0.19562760000000004
+pair,ACS public coverage,NY,logreg,rule,sex,2,200,0.948,0.14271283493482304,0.938,0.13862639999999998
+pair,ACS public coverage,NY,logreg,rule,sex,2,400,0.962,0.10031635465351306,0.954,0.09834744999999999
+pair,ACS public coverage,FL,logreg,rule,sex,2,50,0.966,0.32244306074263046,0.946,0.3132912
+pair,ACS public coverage,FL,logreg,rule,sex,2,100,0.954,0.22873444465874415,0.924,0.2220188
+pair,ACS public coverage,FL,logreg,rule,sex,2,200,0.962,0.1613589322713741,0.938,0.1579905
+pair,ACS public coverage,FL,logreg,rule,sex,2,400,0.94,0.11365641665335771,0.934,0.11163097500000001
+pair,ACS public coverage,IL,logreg,rule,sex,2,50,0.974,0.3074035477748358,0.952,0.2972736
+pair,ACS public coverage,IL,logreg,rule,sex,2,100,0.968,0.21806927616044727,0.958,0.2116372
+pair,ACS public coverage,IL,logreg,rule,sex,2,200,0.958,0.15355088961262311,0.946,0.14950769999999997
+pair,ACS public coverage,IL,logreg,rule,sex,2,400,0.968,0.10808665110974779,0.958,0.10630235
+pair,ACS public coverage,PA,logreg,rule,sex,2,50,0.976,0.2978884205259127,0.954,0.2880592
+pair,ACS public coverage,PA,logreg,rule,sex,2,100,0.958,0.21151947813208913,0.948,0.2047092
+pair,ACS public coverage,PA,logreg,rule,sex,2,200,0.962,0.14910910554344792,0.95,0.14507679999999995
+pair,ACS public coverage,PA,logreg,rule,sex,2,400,0.952,0.10473417549851606,0.942,0.102745575
+pair,ACS public coverage,GA,logreg,rule,sex,2,50,0.952,0.3229061847704247,0.938,0.31356160000000005
+pair,ACS public coverage,GA,logreg,rule,sex,2,100,0.96,0.2291177308035584,0.95,0.2239112
+pair,ACS public coverage,GA,logreg,rule,sex,2,200,0.95,0.16165045375939785,0.94,0.1585258
+pair,ACS public coverage,GA,logreg,rule,sex,2,400,0.958,0.11387085265064886,0.954,0.1122199
+pair,ACS public coverage,WA,logreg,rule,sex,2,50,0.976,0.29800765207479724,0.944,0.2880492
+pair,ACS public coverage,WA,logreg,rule,sex,2,100,0.96,0.2109051043094679,0.936,0.20440360000000002
+pair,ACS public coverage,WA,logreg,rule,sex,2,200,0.958,0.14862428800111258,0.944,0.1447745
+pair,ACS public coverage,WA,logreg,rule,sex,2,400,0.95,0.10470806483372783,0.946,0.102555725
+pair,ACS public coverage,TX,hgb,rule,sex,2,50,0.966,0.3222287285371009,0.946,0.3127392
+pair,ACS public coverage,TX,hgb,rule,sex,2,100,0.966,0.2287111344256187,0.948,0.22247480000000003
+pair,ACS public coverage,TX,hgb,rule,sex,2,200,0.966,0.16131342000735044,0.958,0.1580123
+pair,ACS public coverage,TX,hgb,rule,sex,2,400,0.952,0.113652700439022,0.948,0.111947075
+pair,ACS public coverage,NY,hgb,rule,sex,2,50,0.99,0.2812000892606806,0.966,0.2698524
+pair,ACS public coverage,NY,hgb,rule,sex,2,100,0.97,0.19868992078012093,0.952,0.192342
+pair,ACS public coverage,NY,hgb,rule,sex,2,200,0.956,0.13966176802540467,0.944,0.1355263
+pair,ACS public coverage,NY,hgb,rule,sex,2,400,0.962,0.09806103619613414,0.952,0.09593532499999999
+pair,ACS public coverage,FL,hgb,rule,sex,2,50,0.976,0.3231800498216341,0.95,0.31408
+pair,ACS public coverage,FL,hgb,rule,sex,2,100,0.968,0.22930273937623796,0.942,0.223422
+pair,ACS public coverage,FL,hgb,rule,sex,2,200,0.958,0.16177681638206806,0.942,0.15833930000000002
+pair,ACS public coverage,FL,hgb,rule,sex,2,400,0.958,0.11394291202487929,0.948,0.11216205000000001
+pair,ACS public coverage,IL,hgb,rule,sex,2,50,0.958,0.30177904289857066,0.94,0.2918688
+pair,ACS public coverage,IL,hgb,rule,sex,2,100,0.946,0.21410987070252246,0.928,0.2077332
+pair,ACS public coverage,IL,hgb,rule,sex,2,200,0.954,0.1508242539801716,0.942,0.1469743
+pair,ACS public coverage,IL,hgb,rule,sex,2,400,0.96,0.10609990852049885,0.948,0.1038279
+pair,ACS public coverage,PA,hgb,rule,sex,2,50,0.966,0.2956505889409611,0.93,0.2848924
+pair,ACS public coverage,PA,hgb,rule,sex,2,100,0.954,0.20924455047496177,0.942,0.2027712
+pair,ACS public coverage,PA,hgb,rule,sex,2,200,0.966,0.14750906819275417,0.95,0.14387380000000002
+pair,ACS public coverage,PA,hgb,rule,sex,2,400,0.966,0.10377827387977513,0.956,0.10170447499999999
+pair,ACS public coverage,GA,hgb,rule,sex,2,50,0.976,0.3233581640424804,0.95,0.31358079999999994
+pair,ACS public coverage,GA,hgb,rule,sex,2,100,0.956,0.22933456983989936,0.946,0.22345120000000002
+pair,ACS public coverage,GA,hgb,rule,sex,2,200,0.952,0.16172502731506777,0.946,0.1579399
+pair,ACS public coverage,GA,hgb,rule,sex,2,400,0.95,0.11395009990678781,0.946,0.111982525
+pair,ACS public coverage,WA,hgb,rule,sex,2,50,0.98,0.2885686779094783,0.962,0.27754680000000004
+pair,ACS public coverage,WA,hgb,rule,sex,2,100,0.964,0.2046972410349785,0.958,0.1980704
+pair,ACS public coverage,WA,hgb,rule,sex,2,200,0.932,0.1440700013282014,0.924,0.1401005
+pair,ACS public coverage,WA,hgb,rule,sex,2,400,0.958,0.10129733136265213,0.948,0.09907677499999998
+pair,Diabetes-130,other admissions,logreg,rule,sex,2,50,0.968,0.23701745043285163,0.932,0.2208144
+pair,Diabetes-130,other admissions,logreg,rule,sex,2,100,0.966,0.16857407983154968,0.948,0.1611566
+pair,Diabetes-130,other admissions,logreg,rule,sex,2,200,0.966,0.11746229095137797,0.954,0.11350690000000001
+pair,Diabetes-130,other admissions,logreg,rule,sex,2,400,0.954,0.08239977044934642,0.954,0.080364425
+pair,Diabetes-130,other admissions,logreg,rule,age,2,50,0.97,0.24307236345931332,0.944,0.228444
+pair,Diabetes-130,other admissions,logreg,rule,age,2,100,0.966,0.17144244726985672,0.95,0.1648187
+pair,Diabetes-130,other admissions,logreg,rule,age,2,200,0.954,0.12031015317506046,0.942,0.1165722
+pair,Diabetes-130,other admissions,logreg,rule,age,2,400,0.968,0.08431972070561349,0.96,0.082196825
+pair,Diabetes-130,other admissions,hgb,rule,sex,2,50,0.948,0.2410549166988863,0.936,0.225044
+pair,Diabetes-130,other admissions,hgb,rule,sex,2,100,0.974,0.16885681921479812,0.946,0.1617094
+pair,Diabetes-130,other admissions,hgb,rule,sex,2,200,0.964,0.11814644063183934,0.954,0.11451570000000001
+pair,Diabetes-130,other admissions,hgb,rule,sex,2,400,0.964,0.0831634149610399,0.942,0.08101707500000001
+pair,Diabetes-130,other admissions,hgb,rule,age,2,50,0.968,0.2417892309030718,0.936,0.2260904
+pair,Diabetes-130,other admissions,hgb,rule,age,2,100,0.944,0.17004191674512867,0.932,0.162715
+pair,Diabetes-130,other admissions,hgb,rule,age,2,200,0.962,0.11937467974700161,0.95,0.11552529999999998
+pair,Diabetes-130,other admissions,hgb,rule,age,2,400,0.958,0.08397654586303384,0.942,0.081861925
+pair,Bank marketing,later calls,logreg,rule,age,2,50,0.964,0.29783017239406423,0.942,0.2882148
+pair,Bank marketing,later calls,logreg,rule,age,2,100,0.958,0.21083169714660954,0.944,0.2047476
+pair,Bank marketing,later calls,logreg,rule,age,2,200,0.96,0.14872698522885652,0.948,0.14541679999999998
+pair,Bank marketing,later calls,logreg,rule,age,2,400,0.954,0.10474123606912705,0.946,0.10294987500000001
+pair,Bank marketing,later calls,logreg,rule,marital,2,50,0.954,0.2967008516564519,0.93,0.2875512
+pair,Bank marketing,later calls,logreg,rule,marital,2,100,0.972,0.21023895330252237,0.96,0.204098
+pair,Bank marketing,later calls,logreg,rule,marital,2,200,0.942,0.14813171063510425,0.93,0.14428269999999999
+pair,Bank marketing,later calls,logreg,rule,marital,2,400,0.968,0.10432577104831853,0.96,0.10220865
+pair,Bank marketing,later calls,hgb,rule,age,2,50,0.974,0.2695974443310506,0.936,0.25783079999999997
+pair,Bank marketing,later calls,hgb,rule,age,2,100,0.964,0.19089655472826536,0.956,0.1845134
+pair,Bank marketing,later calls,hgb,rule,age,2,200,0.956,0.13441689878645927,0.944,0.13095749999999998
+pair,Bank marketing,later calls,hgb,rule,age,2,400,0.958,0.09450764841947872,0.956,0.0925058
+pair,Bank marketing,later calls,hgb,rule,marital,2,50,0.976,0.2692177700403986,0.966,0.2583276
+pair,Bank marketing,later calls,hgb,rule,marital,2,100,0.974,0.1901576687279507,0.954,0.1838538
+pair,Bank marketing,later calls,hgb,rule,marital,2,200,0.966,0.13374691976898032,0.956,0.1306098
+pair,Bank marketing,later calls,hgb,rule,marital,2,400,0.966,0.09404482485552179,0.958,0.09237540000000001
+race x sex,ACS income,TX,logreg,rule,race x sex,8,50,0.964,0.3678385176396972,0.958,0.3692653
+race x sex,ACS income,TX,logreg,rule,race x sex,8,100,0.966,0.2631270799030077,0.956,0.2621712
+race x sex,ACS income,TX,logreg,rule,race x sex,8,200,0.958,0.18655475266208874,0.956,0.18508299999999997
+race x sex,ACS income,TX,logreg,rule,race x sex,8,400,0.954,0.13177268776826878,0.956,0.131121225
+race x sex,ACS income,NY,logreg,rule,race x sex,8,50,0.974,0.3573149463071341,0.962,0.3576513
+race x sex,ACS income,NY,logreg,rule,race x sex,8,100,0.96,0.25480692096243446,0.95,0.253025675
+race x sex,ACS income,NY,logreg,rule,race x sex,8,200,0.956,0.18052676196085918,0.952,0.1789109
+race x sex,ACS income,NY,logreg,rule,race x sex,8,400,0.968,0.12753501795336863,0.956,0.126636725
+race x sex,ACS income,FL,logreg,rule,race x sex,8,50,0.966,0.3779225340115645,0.946,0.3770697
+race x sex,ACS income,FL,logreg,rule,race x sex,8,100,0.968,0.27072694130097646,0.944,0.26769840000000006
+race x sex,ACS income,FL,logreg,rule,race x sex,8,200,0.952,0.19200543620156962,0.948,0.18937849999999998
+race x sex,ACS income,FL,logreg,rule,race x sex,8,400,0.944,0.1356043773693446,0.936,0.134104425
+race x sex,ACS income,IL,logreg,rule,race x sex,8,50,0.978,0.36427216083798714,0.964,0.3659086
+race x sex,ACS income,IL,logreg,rule,race x sex,8,100,0.974,0.2604777827320452,0.962,0.2588627
+race x sex,ACS income,IL,logreg,rule,race x sex,8,200,0.95,0.1844810014162058,0.944,0.1829134
+race x sex,ACS income,IL,logreg,rule,race x sex,8,400,0.964,0.1303067649006827,0.958,0.1295871
+race x sex,ACS income,PA,logreg,rule,race x sex,8,50,0.964,0.37022632159490204,0.94,0.3717402
+race x sex,ACS income,PA,logreg,rule,race x sex,8,100,0.956,0.2652967807318986,0.95,0.26343399999999995
+race x sex,ACS income,PA,logreg,rule,race x sex,8,200,0.97,0.18797998517641776,0.958,0.1860014
+race x sex,ACS income,PA,logreg,rule,race x sex,8,400,0.954,0.1327230792455499,0.934,0.13170502499999998
+race x sex,ACS income,GA,logreg,rule,race x sex,8,50,0.97,0.3695844512863164,0.954,0.3707755
+race x sex,ACS income,GA,logreg,rule,race x sex,8,100,0.958,0.26452972547487535,0.944,0.2626408
+race x sex,ACS income,GA,logreg,rule,race x sex,8,200,0.932,0.18748810476944197,0.938,0.18631389999999998
+race x sex,ACS income,GA,logreg,rule,race x sex,8,400,0.962,0.13244096584267226,0.948,0.13135755
+race x sex,ACS income,WA,logreg,rule,race x sex,8,50,0.972,0.35388924841852953,0.952,0.354657
+race x sex,ACS income,WA,logreg,rule,race x sex,8,100,0.97,0.252550122266962,0.948,0.252184525
+race x sex,ACS income,WA,logreg,rule,race x sex,8,200,0.958,0.17898478263118967,0.932,0.1784511
+race x sex,ACS income,WA,logreg,rule,race x sex,8,400,0.97,0.12632551622668597,0.952,0.126380525
+race x sex,ACS income,TX,hgb,rule,race x sex,8,50,0.956,0.36406798258264833,0.942,0.3654619
+race x sex,ACS income,TX,hgb,rule,race x sex,8,100,0.958,0.26023768202463043,0.94,0.259369425
+race x sex,ACS income,TX,hgb,rule,race x sex,8,200,0.96,0.18437557495142387,0.948,0.1835687
+race x sex,ACS income,TX,hgb,rule,race x sex,8,400,0.96,0.13025037978203627,0.954,0.12969060000000002
+race x sex,ACS income,NY,hgb,rule,race x sex,8,50,0.966,0.3410514712874279,0.944,0.3401421
+race x sex,ACS income,NY,hgb,rule,race x sex,8,100,0.968,0.24332679264582846,0.948,0.241505225
+race x sex,ACS income,NY,hgb,rule,race x sex,8,200,0.952,0.17234804981724564,0.936,0.17052179999999997
+race x sex,ACS income,NY,hgb,rule,race x sex,8,400,0.97,0.12156940915691822,0.964,0.12056550000000002
+race x sex,ACS income,FL,hgb,rule,race x sex,8,50,0.968,0.3751515962067761,0.956,0.3742065
+race x sex,ACS income,FL,hgb,rule,race x sex,8,100,0.956,0.2682339366679535,0.942,0.2654552
+race x sex,ACS income,FL,hgb,rule,race x sex,8,200,0.958,0.19026785822179107,0.948,0.1880666
+race x sex,ACS income,FL,hgb,rule,race x sex,8,400,0.954,0.13445206958998215,0.94,0.132937675
+race x sex,ACS income,IL,hgb,rule,race x sex,8,50,0.964,0.3557547134395552,0.948,0.3568655
+race x sex,ACS income,IL,hgb,rule,race x sex,8,100,0.962,0.2543190304469384,0.946,0.252978625
+race x sex,ACS income,IL,hgb,rule,race x sex,8,200,0.976,0.18011144554019481,0.966,0.1789778
+race x sex,ACS income,IL,hgb,rule,race x sex,8,400,0.96,0.1271615489681828,0.952,0.126950925
+race x sex,ACS income,PA,hgb,rule,race x sex,8,50,0.966,0.3630145228316104,0.942,0.36366560000000003
+race x sex,ACS income,PA,hgb,rule,race x sex,8,100,0.972,0.259772675911774,0.96,0.258951925
+race x sex,ACS income,PA,hgb,rule,race x sex,8,200,0.962,0.18409808860175417,0.956,0.1831225
+race x sex,ACS income,PA,hgb,rule,race x sex,8,400,0.962,0.13003950250212287,0.962,0.12950992499999997
+race x sex,ACS income,GA,hgb,rule,race x sex,8,50,0.972,0.36599946070046635,0.972,0.3667817
+race x sex,ACS income,GA,hgb,rule,race x sex,8,100,0.96,0.26166479754402794,0.946,0.2603363000000001
+race x sex,ACS income,GA,hgb,rule,race x sex,8,200,0.972,0.18546146249688372,0.96,0.1841328
+race x sex,ACS income,GA,hgb,rule,race x sex,8,400,0.966,0.13103346428202148,0.95,0.130459825
+race x sex,ACS income,WA,hgb,rule,race x sex,8,50,0.962,0.34304830525634383,0.946,0.3422931
+race x sex,ACS income,WA,hgb,rule,race x sex,8,100,0.964,0.24480143635885468,0.95,0.245330925
+race x sex,ACS income,WA,hgb,rule,race x sex,8,200,0.97,0.17309922076178516,0.96,0.17345785
+race x sex,ACS income,WA,hgb,rule,race x sex,8,400,0.962,0.12235178842744082,0.942,0.12281165000000001

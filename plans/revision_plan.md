@@ -8,3 +8,13 @@ D. Baselines (R1.9, R2.3, R2.11). CP, normal, PPI λ = 1, PPI λ tuned on the au
 E. Robustness (R1.10, R2.4). Without-replacement audits of pools of 30–5000 (exact); shift-magnitude grid in simulation; ACS thresholds 0.3, 0.5, 0.7; Γ assumed 1.1–3 against the observed odds change; Γ implied by an audit.
 F. Estimators (R2.9, R2.10). EM iterations to convergence, five starting values, label-shift goodness-of-fit test; black-box shift estimation (BBSE) and PAPE (re-implemented) on real and simulated cells.
 G. Dependence (R1.5, R2.7). Average errors within target population before testing (Friedman with permutation p-value); leave-one-target-out ranks; simulation blocks = scenario × pool.
+
+## Addendum, second pass
+Written 2026-12-31, after the analyses A-G were known and before H-I were run. Exploratory. Everything listed is reported, whatever the outcome. Seed 20261233.
+
+H. Budget on top of a covariate-shift correction (R2.2). Replace the calibrated probabilities g in Eq. (13) by the importance-weighted calibration used for PAPE. For all 274 cells compare the odds change still needed to reach the true precision, the half-width of the range at a budget of 1.5, and the number of cells covered at budgets 1.25, 1.5, 2 and 3.
+I. Fairness audits (R1.9), on the cells of the baseline comparison (36 pairs of groups) and, for many groups, on the race x sex groups of the income task (14 target x classifier sets).
+   I1. Betting audit (Chugg et al.): sequential test of equal precision with online-Newton bets in [-1/2, 1/2], and the confidence sequence for the gap obtained by shifting the null. Against LiPA's Newcombe interval at m = 50, 100, 200, 400 per group: coverage and width at a fixed m; rejection of equal precision at a fixed m; and false alarms when the interval is inspected after every label pair from 10 to 400 and both groups are given the pooled precision. 1000 repetitions (width: 200 repetitions, gap grid 0.01).
+   I2. Bootstrap audit (Cherian and Candes, Algorithm 2, w0 = infinity, p* = 0.01), two-sided, target value 0 so that the disparity is the precision itself; m labels per group; 500 bootstrap samples, 500 repetitions. Against Clopper-Pearson intervals at level alpha/G on the same draws: joint coverage and mean width.
+J. The population-level Friedman permutation test of G repeated with PAPE and BBSE included.
+K. Correction: the bound of Proposition 2 must include the alternative t - delta = 0 (or t + delta = 1), which the code had dropped.
