@@ -1,0 +1,9 @@
+item,value1,value2,detail,supported
+C1,0.7348205316777511,0.07586328325004656,alarm: 158 with error > 0.10; 130 with error < 0.02,False
+C2,0.910788462089151,0.08835417826628934,alarm: 158 with error > 0.10; 130 with error < 0.02,True
+160 labels (no hypothesis),0.973684312219977,0.09809031845003256,alarm: 158 with error > 0.10; 130 with error < 0.02,True
+C3,0.26913533350218316,,smallest of the largest errors,True
+C4,11.071428571428555,0.08039598020098995,"{'PAPE': 2.67, 'confidence-based': 3.25, 'ATC (flagged cases)': 3.58, 'importance-weighted': 4.25, 'BBSE': 4.58, 'label-shift EM': 4.83, 'source PPV': 4.83}",False
+without EM and BBSE (no hypothesis),7.400000000000006,0.11299435028248588,"{'ATC (flagged cases)': np.float64(3.0), 'PAPE': np.float64(2.25), 'confidence-based': np.float64(2.58), 'importance-weighted': np.float64(3.33), 'source PPV': np.float64(3.83)}",
+C5,0.375,,"{1.25: 35, 1.5: 60, 2: 84, 3: 90} of 96",True
+C6,0.975615831647564,,lowest probability over cells,True
